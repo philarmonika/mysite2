@@ -1,0 +1,13 @@
+{
+  "folders": [
+	{
+		"path": "img/gallery"
+	},
+	{
+		"path": "img/icons"
+	}
+],
+  "settings": {
+    "liveServer.settings.multiRootWorkspaceName": "icons"
+  }
+}

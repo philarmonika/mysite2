@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Imperial+Script&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <title>philarmonika</title>
+  </head>
+
+  <body>
+    <header>
+      <div class="logo">philarmonika</div>
+      <nav id="nav" class="">
+        <ul>
+          <li><a href="#">Про мене</a></li>
+          <li><a href="#">Портфоліо</a></li>
+          <li><a href="#">Досвід</a></li>
+          <li><a href="#">Контакти</a></li>
+        </ul>
+      </nav>
+      <div class="nav-icon">
+        <a href="javascript:voild(0);" class="icon" onclick="navopen()">
+          <img
+            src="/img/icons/nav-icon.svg"
+            alt="Open 
+        navigation"
+          />
+        </a>
+      </div>
+    </header>
+    <main>
+      <div class="about gray-bg" id="about">
+        <div class="align-center">
+          <img src="/img/portrait.png" alt="portrait" class="portrait" />
+          <div class="about-text">
+            <h1>Художниця</h1>
+            <p>
+              Виконую художні роботи на замовлення. Малюю графітним олівцем,
+              олійними та акриловими фарбами.
+            </p>
+            <a href="#portfolio">Портфоліо</a>
+            <a href="/img/gallery/preview/acrylic-portrait.jpg" target="_blank">
+              <figure>
+                <img src="/img/gallery/preview/" alt="Леді" />
+                <figcaption>
+                  <h2>"Леді</h2>
+                  <div class="desc">(Олійний живопис)</div>
+                </figcaption>
+              </figure>
+            </a>
+            <a href="/img/gallery/roses.JPG" target="_blank">
+              <figure>
+                <img
+                  src="/img/gallery/batik-daisies.JPG"
+                  alt="Олійний живопис"
+                />
+                <figcaption>
+                  <h2>"Натюрморт"</h2>
+                  <div class="desc">(Олійний живопис)</div>
+                </figcaption>
+              </figure>
+            </a>
+            <a href="/img/gallery/acrylic-portrait.JPG" target="_blank">
+              <figure>
+                <img src="/img/gallery/acrylic-portrait.JPG" alt="Джолі" />
+                <figcaption>
+                  <h2>"Джолі"</h2>
+                  <div class="desc">(Акриловий живопис)</div>
+                </figcaption>
+              </figure>
+            </a>
+            <a href="/img/gallery/cat.JPG" target="_blank">
+              <figure>
+                <img src="/img/gallery/cat.JPG" alt="Кіт" />
+                <figcaption>
+                  <h2>"Кіт"</h2>
+                  <div class="desc">(Акриловий живопис)</div>
+                </figcaption>
+              </figure>
+            </a>
+            <a href="/img/gallery/pencil-portpait.JPG" target="_blank">
+              <figure>
+                <img src="/img/gallery/pencil-portpait.JPG" alt="Погляд" />
+                <figcaption>
+                  <h2>"Погляд"</h2>
+                  <div class="desc">(Графітний олівець)</div>
+                </figcaption>
+              </figure>
+            </a>
+            <a href="/img/gallery/pencil-portpait.JPG" target="_blank">
+              <figure>
+                <img src="/img/gallery/pencil-portpait.JPG" alt="Модель" />
+                <figcaption>
+                  <h2>"Модель"</h2>
+                  <div class="desc">(Графітний олівець)</div>
+                </figcaption>
+              </figure>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="portfolio" id="portfolio">
+        <h1>Портфоліо</h1>
+        <div class="container align-center"></div>
+      </div>
+      <div class="experience gray-bg" id="experience">
+        <h1>Досвід</h1>
+        <div class="container align-center">
+          <div class="skill">
+            <div class="icon-container">
+              <img src="/img/icons/brush.svg" alt="skill icon" />
+            </div>
+            <div class="skill-caption">
+              <div class="skill-name">Олійний живопис</div>
+              <div class="skill-level">
+                <div class="range" style="width: 80%"></div>
+              </div>
+            </div>
+          </div>
+          <div class="skill">
+            <div class="icon-container">
+              <img src="/img/icons/palette.svg" alt="skill icon" />
+            </div>
+
+            <div class="skill-caption">
+              <div class="skill-name">Акриловий живопис</div>
+              <div class="skill-level">
+                <div class="range" style="width: 70%"></div>
+              </div>
+            </div>
+          </div>
+          <div class="skill">
+            <div class="icon-container">
+              <img src="/img/icons/pencil.svg" alt="skill icon" />
+            </div>
+            <div class="skill-caption">
+              <div class="skill-name">Графітний олівець</div>
+              <div class="skill-level">
+                <div class="range" style="width: 80%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contacts" id="contacts">
+        <!-- Контакти -->
+      </div>
+    </main>
+    <footer></footer>
+    <script>
+      function navopen() {
+        var x = document.getElementById("nav");
+        if (x.className === "") {
+          x.className += "show";
+        } else {
+          x.className = "";
+        }
+      }
+    </script>
+  </body>
+</html>
